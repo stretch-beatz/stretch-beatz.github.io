@@ -14,7 +14,7 @@ livecoded algorave is ephemeral and until summer 2026 I was in the imposter synd
 
 ### Older stuff & practices 
 
-https://youtube.com/playlist?list=PLMdQd0EIuvHs&si=ee8s-50LDzgkPG2U
+[Playlist on old account](https://youtube.com/playlist?list=PLMdQd0EIuvHs)
 
 ```
       ___		
