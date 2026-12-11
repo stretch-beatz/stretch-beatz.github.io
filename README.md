@@ -2,7 +2,8 @@
 
 livecoded remixes & data driven weirdness ( [strudel.cc](https://strudel.cc) / javascript )
 
-livecoded algorave is ephemeral and until summer 2026 I was in the imposter syndrome club, so there is not a lot of stuff up yet. I'm working on it.
+livecoded algorave is ephemeral and until summer 2026 I was in the imposter syndrome club, so there is not a lot of stuff up. I'm working on it.
+
 
 ## Videos
 
@@ -12,9 +13,11 @@ livecoded algorave is ephemeral and until summer 2026 I was in the imposter synd
 ### Knob twiddling Alder Set Rebuild
 [![Watch the video](https://github.com/user-attachments/assets/e5b60f75-1746-4ef6-bb16-0f51296add3e)](https://youtu.be/Tgro8VRyfFE)
 
+
+
 ### Older stuff & practices 
 
-[Playlist on old account](https://youtube.com/playlist?list=PLMdQd0EIuvHs)
+[Playlist of older things](https://youtube.com/playlist?list=PLMdQd0EIuvHs)
 
 ```
       ___		
@@ -29,8 +32,14 @@ ___/  | |  \___
   /___| |___\    	
 ```
 
+## The sadness of the untidy livecoder.
+
+My best FoxDot sets were not recorded :) 
+- The time I turned [Bullet by Hyro the Hero](https://www.youtube.com/watch?v=ACEKhljj5bk) into agit doom core and then "Jingle Bells" due to a happy accident of timing with a remix comp.
+- The time I sat in the Nine Ladies Stone Circle at 6am in Febuary to accompany the Equinox sunrise.
 
 
-contact : info@stretch-beatz.uk
-
-youtube : https://www.youtube.com/@stretch___beatz
+## Contacts & Stuff
+- [GitHub](https://github.com/stretch-beatz/) [Sessions Repo](https://github.com/stretch-beatz/sessions)
+- contact : info@stretch-beatz.uk
+- youtube : [https://www.youtube.com/@stretch___beatz](https://www.youtube.com/@stretch___beatz)
