@@ -44,7 +44,7 @@ My best FoxDot sets were not recorded :)
 - [GitHub](https://github.com/stretch-beatz/)
 - [Sessions Repo](https://github.com/stretch-beatz/sessions)
 - contact : info@stretch-beatz.uk
-- youtube : [@stretch___beatz](https://www.youtube.com/@stretch___beatz)
+- youtube : [stretch___beatz](https://www.youtube.com/@stretch___beatz)
 
 
 ## Me
