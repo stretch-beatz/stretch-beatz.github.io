@@ -36,7 +36,7 @@ ___/  | |  \___
 
 My best FoxDot sets were not recorded :) 
 - The time I turned [Bullet by Hyro the Hero](https://www.youtube.com/watch?v=ACEKhljj5bk) into agit doom core and then "Jingle Bells" due to a happy accident of timing with a remix comp.
-- The time I sat in the Nine Ladies Stone Circle at 6am in Febuary to accompany the Equinox sunrise.
+- The time I sat in a freezing [Nine Ladies Stone Circle](https://www.english-heritage.org.uk/visit/places/nine-ladies-stone-circle) at 6am to accompany the Equinox sunrise.
 
 
 ## Contacts & Stuff
