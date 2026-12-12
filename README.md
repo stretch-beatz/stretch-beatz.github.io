@@ -46,3 +46,9 @@ My best FoxDot sets were not recorded :)
 - contact : info@stretch-beatz.uk
 - youtube : [@stretch___beatz](https://www.youtube.com/@stretch___beatz)
 
+
+## Me
+
+stretch___beatz is Martyn Eggleton, a tall, old programmer and teacher from Sheffield, UK
+
+
