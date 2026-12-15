@@ -4,7 +4,6 @@ livecoded remixes & data driven weirdness ( [strudel.cc](https://strudel.cc) / j
 
 livecoded algorave is ephemeral and until summer 2026 I was in the imposter syndrome club, so there is not a lot of stuff up. I'm working on it.
 
-
 ## Videos
 
 ### Live at Alder : Patternclub livecode showcase 2026
@@ -13,11 +12,6 @@ livecoded algorave is ephemeral and until summer 2026 I was in the imposter synd
 ### Knob twiddling Alder Set Rebuild
 [![Watch the video](https://github.com/user-attachments/assets/e5b60f75-1746-4ef6-bb16-0f51296add3e)](https://youtu.be/Tgro8VRyfFE)
 
-
-
-### Older stuff & practices 
-
-[Playlist of older things](https://youtube.com/playlist?list=PLMdQd0EIuvHs)
 
 ```
       ___		
@@ -31,6 +25,13 @@ ___/  | |  \___
    ___| |___	  
   /___| |___\    	
 ```
+
+
+### Older stuff & practices 
+
+[Playlist of older things](https://youtube.com/playlist?list=PLMdQd0EIuvHs)
+
+![stretch__beatz logo|200](stretch___beatz_logo_bad.jpg)
 
 ## The sadness of the untidy livecoder.
 
