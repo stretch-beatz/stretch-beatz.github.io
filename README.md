@@ -31,7 +31,7 @@ ___/  | |  \___
 
 [Playlist of older things](https://youtube.com/playlist?list=PLMdQd0EIuvHs)
 
-![stretch__beatz logo|200](stretch___beatz_logo_bad.jpg)
+![stretch__beatz logo](stretch___beatz_logo_bad.jpg)
 
 ## The sadness of the untidy livecoder.
 
